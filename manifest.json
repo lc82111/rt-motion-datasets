@@ -1,0 +1,924 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_version": "unified-redo-v1",
+  "seed": 20261101,
+  "repository_slug": "lc82111/rt-motion-datasets",
+  "repository_url": "https://github.com/lc82111/rt-motion-datasets",
+  "companion_url": "https://lc82111.github.io/rt-motion-tsfm/",
+  "release_tag": "v1.0.0",
+  "summary": {
+    "primary_datasets": 12,
+    "total_cohorts_including_controls": 13,
+    "primary_eligible_patients": 643,
+    "primary_eligible_trajectories": 4021,
+    "source_patients": 644,
+    "source_trajectories": 4143,
+    "total_samples_all_cohorts": 54568906
+  },
+  "cohorts": {
+    "D1": {
+      "cohort_id": "D1",
+      "title": "D1: Lung kV/MV Cycles",
+      "npz_filename": "D01_lung_kv_mv.npz",
+      "regime": "respiratory",
+      "filtering": "raw",
+      "anatomical_site": "Lung",
+      "modality": "Kilovoltage (kV) and megavoltage (MV) X-ray phantom replay of patient lung motion",
+      "nominal_rate_hz": "11.0 Hz (kV) / 12.7 Hz (MV)",
+      "centers": "1 acquisition center (Aarhus University Hospital; 3 source patients from Northern Sydney Cancer Centre)",
+      "cluster_unit": "recording",
+      "target_names": [
+        "LR",
+        "SI",
+        "AP"
+      ],
+      "target_units": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "surrogate_names": [
+        "RPM_LR",
+        "RPM_SI",
+        "RPM_AP"
+      ],
+      "surrogate_units": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "horizons_s": [
+        0.2,
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "nominal_steps": [
+        3,
+        6,
+        13,
+        25,
+        64
+      ],
+      "primary_regime": "1x",
+      "context_primary": 128,
+      "context_1x": 128,
+      "context_2x": 256,
+      "primary_metric": "Mean 3D (mm)",
+      "window_cutoff_policy": "24_cutoffs_in_final_30pct",
+      "counts": {
+        "source_patients": 8,
+        "source_trajectories": 8,
+        "total_samples": 13421,
+        "eligible_primary_patients": 8,
+        "eligible_primary_trajectories": 8,
+        "eligible_primary_samples": 13421,
+        "eligible_1x_patients": 8,
+        "eligible_1x_trajectories": 8,
+        "eligible_2x_patients": 8,
+        "eligible_2x_trajectories": 8,
+        "primary_test_windows": 192,
+        "num_folds": 8
+      },
+      "primary_windows_sha256": "2cc9d09a9536973914e8f6571fab2cfd1edea975c6dcb9954b0c319eaf038abc",
+      "citation_keys": [
+        "mueller2022match"
+      ],
+      "doi": "10.1002/mp.15418",
+      "upstream_url": "https://aapm.org/GrandChallenge/MATCH/",
+      "license_note": "Public AAPM Grand Challenge (MATCH) benchmark release; cite Mueller et al. (Med Phys 2022).",
+      "size_bytes": 307953,
+      "sha256": "d15a2e88f6debb06e1bbb4c8b41de03d730430b5c440824dd46648496b928c22",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D01_lung_kv_mv.npz"
+    },
+    "D2": {
+      "cohort_id": "D2",
+      "title": "D2: Lung X-ray/LED Cycles",
+      "npz_filename": "D02_lung_xray_led.npz",
+      "regime": "respiratory",
+      "filtering": "pre-smoothed",
+      "anatomical_site": "Lung",
+      "modality": "Stereoscopic X-ray internal target + optical LED external chest surrogate (CyberKnife Synchrony)",
+      "nominal_rate_hz": "50 Hz",
+      "centers": "1 (Georgetown University Hospital; curated by Image X Institute)",
+      "cluster_unit": "recording",
+      "target_names": [
+        "LR",
+        "SI",
+        "AP"
+      ],
+      "target_units": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "surrogate_names": [
+        "external_LED"
+      ],
+      "surrogate_units": [
+        "mm"
+      ],
+      "horizons_s": [
+        0.2,
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "nominal_steps": [
+        10,
+        25,
+        50,
+        100,
+        250
+      ],
+      "primary_regime": "1x",
+      "context_primary": 512,
+      "context_1x": 512,
+      "context_2x": 1024,
+      "primary_metric": "Mean 3D (mm)",
+      "window_cutoff_policy": "24_cutoffs_in_final_30pct",
+      "counts": {
+        "source_patients": 4,
+        "source_trajectories": 4,
+        "total_samples": 588662,
+        "eligible_primary_patients": 4,
+        "eligible_primary_trajectories": 4,
+        "eligible_primary_samples": 588662,
+        "eligible_1x_patients": 4,
+        "eligible_1x_trajectories": 4,
+        "eligible_2x_patients": 4,
+        "eligible_2x_trajectories": 4,
+        "primary_test_windows": 96,
+        "num_folds": 4
+      },
+      "primary_windows_sha256": "14e3a0b5bbcf331978f1e38c381e7e48570af1f573291ae636a704030768eefb",
+      "citation_keys": [
+        "suh2008synchrony"
+      ],
+      "doi": "10.1088/0031-9155/53/13/016",
+      "upstream_url": "https://github.com/Image-X-Institute/Real-Time-Motion-Management-Benchmarking",
+      "license_note": "MIT License in upstream Image X repository; cite Suh et al. (Phys Med Biol 2008).",
+      "size_bytes": 9991238,
+      "sha256": "246dad1f9392faf123eaca19e9d2c566fb1ce03c219a3b2aae2f85a2322f04b8",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D02_lung_xray_led.npz"
+    },
+    "D3": {
+      "cohort_id": "D3",
+      "title": "D3: Liver 4D-US Cycles",
+      "npz_filename": "D03_liver_4dus.npz",
+      "regime": "respiratory",
+      "filtering": "raw",
+      "anatomical_site": "Liver",
+      "modality": "Freehand 4D ultrasound internal vessel target + 3D optical chest LEDs",
+      "nominal_rate_hz": "21 Hz",
+      "centers": "1 (University of Luebeck bimodal ultrasound-optical study)",
+      "cluster_unit": "subject",
+      "target_names": [
+        "US_x",
+        "US_y",
+        "US_z"
+      ],
+      "target_units": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "surrogate_names": [
+        "LED_x",
+        "LED_y",
+        "LED_z"
+      ],
+      "surrogate_units": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "horizons_s": [
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "nominal_steps": [
+        10,
+        21,
+        42,
+        104
+      ],
+      "primary_regime": "2x",
+      "context_primary": 512,
+      "context_1x": 256,
+      "context_2x": 512,
+      "primary_metric": "Mean 3D (mm)",
+      "window_cutoff_policy": "single_cutoff_at_70pct",
+      "counts": {
+        "source_patients": 7,
+        "source_trajectories": 7,
+        "total_samples": 48416,
+        "eligible_primary_patients": 7,
+        "eligible_primary_trajectories": 7,
+        "eligible_primary_samples": 48416,
+        "eligible_1x_patients": 7,
+        "eligible_1x_trajectories": 7,
+        "eligible_2x_patients": 7,
+        "eligible_2x_trajectories": 7,
+        "primary_test_windows": 7,
+        "num_folds": 5
+      },
+      "primary_windows_sha256": "9518dbd98aa66ef3180ac3977a3f86b407c9ff7fbb3bb60b1adc88c256851be4",
+      "citation_keys": [
+        "ernst2012correlation"
+      ],
+      "doi": "10.1007/s11548-011-0653-6",
+      "upstream_url": "https://doi.org/10.1007/s11548-011-0653-6",
+      "license_note": "Academic research archive (University of Luebeck); verify upstream redistribution terms before public mirroring.",
+      "size_bytes": 1181770,
+      "sha256": "8bebd11b6e3f9d33d33d39c13d17de42d2947c75884c349504ff8690a49c37d2",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D03_liver_4dus.npz"
+    },
+    "D4": {
+      "cohort_id": "D4",
+      "title": "D4: Chest Optical Cycles",
+      "npz_filename": "D04_chest_optical.npz",
+      "regime": "respiratory",
+      "filtering": "raw",
+      "anatomical_site": "Chest wall",
+      "modality": "3D optical chest-wall LED markers (CyberKnife Synchrony)",
+      "nominal_rate_hz": "26 Hz",
+      "centers": "1 (Georgetown University Hospital; curated in Luebeck archive)",
+      "cluster_unit": "patient",
+      "target_names": [
+        "x",
+        "y",
+        "z"
+      ],
+      "target_units": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "surrogate_names": [],
+      "surrogate_units": [],
+      "horizons_s": [
+        0.2,
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "nominal_steps": [
+        5,
+        13,
+        26,
+        52,
+        130
+      ],
+      "primary_regime": "2x",
+      "context_primary": 512,
+      "context_1x": 256,
+      "context_2x": 512,
+      "primary_metric": "Mean 3D (mm)",
+      "window_cutoff_policy": "single_cutoff_at_70pct",
+      "counts": {
+        "source_patients": 31,
+        "source_trajectories": 306,
+        "total_samples": 39947631,
+        "eligible_primary_patients": 31,
+        "eligible_primary_trajectories": 285,
+        "eligible_primary_samples": 37430382,
+        "eligible_1x_patients": 31,
+        "eligible_1x_trajectories": 285,
+        "eligible_2x_patients": 31,
+        "eligible_2x_trajectories": 285,
+        "primary_test_windows": 285,
+        "num_folds": 5
+      },
+      "primary_windows_sha256": "b9f839e1ddd5e5d7030000fdaa69d245bae774c7a6fa6f44213525bbb288e4dd",
+      "citation_keys": [
+        "ernst2013evaluating"
+      ],
+      "doi": "10.1088/0031-9155/58/11/3911",
+      "upstream_url": "https://doi.org/10.1088/0031-9155/58/11/3911",
+      "license_note": "Academic research archive (Georgetown / University of Luebeck); verify upstream redistribution terms before public mirroring.",
+      "size_bytes": 426723261,
+      "sha256": "d4a79ae964cc8c0bab3a2eb77c4d3e11292c21db8c83db68b6cb1c32e05b22c7",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D04_chest_optical.npz"
+    },
+    "D5": {
+      "cohort_id": "D5",
+      "title": "D5: Belt/Spirometry Cycles",
+      "npz_filename": "D05_belt_spirometry.npz",
+      "regime": "respiratory",
+      "filtering": "raw",
+      "anatomical_site": "Thorax and abdomen",
+      "modality": "Thoracic and abdominal circumference belts + airway pressure, airflow, and tidal volume",
+      "nominal_rate_hz": "100 Hz",
+      "centers": "1 (University of Canterbury PhysioNet respiratory study)",
+      "cluster_unit": "subject",
+      "target_names": [
+        "chest_circumference",
+        "abdominal_circumference"
+      ],
+      "target_units": [
+        "mm",
+        "mm"
+      ],
+      "surrogate_names": [
+        "pressure",
+        "airflow",
+        "tidal_volume"
+      ],
+      "surrogate_units": [
+        "cmH2O",
+        "L/s",
+        "L"
+      ],
+      "horizons_s": [
+        0.2,
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "nominal_steps": [
+        20,
+        50,
+        100,
+        200,
+        500
+      ],
+      "primary_regime": "1x",
+      "context_primary": 1024,
+      "context_1x": 1024,
+      "context_2x": 2048,
+      "primary_metric": "Coord. MAE (mm)",
+      "window_cutoff_policy": "single_cutoff_at_70pct",
+      "counts": {
+        "source_patients": 80,
+        "source_trajectories": 80,
+        "total_samples": 9518297,
+        "eligible_primary_patients": 80,
+        "eligible_primary_trajectories": 80,
+        "eligible_primary_samples": 9518297,
+        "eligible_1x_patients": 80,
+        "eligible_1x_trajectories": 80,
+        "eligible_2x_patients": 80,
+        "eligible_2x_trajectories": 80,
+        "primary_test_windows": 80,
+        "num_folds": 5
+      },
+      "primary_windows_sha256": "c4b6994e103d77bbf090778c1700a93f25fb7bed0acefcaf34b7b547ff591808",
+      "citation_keys": [
+        "guy2024respiratorydata"
+      ],
+      "doi": "10.13026/d767-e709",
+      "upstream_url": "https://physionet.org/content/respiratory-data-pap-therapy/1.0.0/",
+      "license_note": "Creative Commons Attribution 4.0 International (CC BY 4.0); cite Guy et al. (Data Brief 2024).",
+      "size_bytes": 87655375,
+      "sha256": "2e0153c421f4e7d2d0254f959111bbc86e89a5509b0d072990ebcdec52495f70",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D05_belt_spirometry.npz"
+    },
+    "D6": {
+      "cohort_id": "D6",
+      "title": "D6: Liver/Lung 6D Cycles I",
+      "npz_filename": "D06_liver_lung_6d_i.npz",
+      "regime": "respiratory",
+      "filtering": "raw",
+      "anatomical_site": "Liver and lung",
+      "modality": "6-DoF internal tumor translation and rotation (kilovoltage KIM and electromagnetic Calypso beacon; IntERAct)",
+      "nominal_rate_hz": "5 Hz",
+      "centers": "3-4 Australian centers (TROG 17.03 LARK and LIGHT-SABR; Image X IntERAct)",
+      "cluster_unit": "trace",
+      "target_names": [
+        "AP",
+        "SI",
+        "LR",
+        "rAP",
+        "rSI",
+        "rLR"
+      ],
+      "target_units": [
+        "mm",
+        "mm",
+        "mm",
+        "deg",
+        "deg",
+        "deg"
+      ],
+      "surrogate_names": [],
+      "surrogate_units": [],
+      "horizons_s": [
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "nominal_steps": [
+        3,
+        5,
+        10,
+        25
+      ],
+      "primary_regime": "2x",
+      "context_primary": 512,
+      "context_1x": 256,
+      "context_2x": 512,
+      "primary_metric": "Mean 3D (mm) + Rot. MAE (deg)",
+      "window_cutoff_policy": "single_cutoff_at_70pct",
+      "counts": {
+        "source_patients": 15,
+        "source_trajectories": 15,
+        "total_samples": 23779,
+        "eligible_primary_patients": 15,
+        "eligible_primary_trajectories": 15,
+        "eligible_primary_samples": 23779,
+        "eligible_1x_patients": 15,
+        "eligible_1x_trajectories": 15,
+        "eligible_2x_patients": 15,
+        "eligible_2x_trajectories": 15,
+        "primary_test_windows": 15,
+        "num_folds": 5
+      },
+      "primary_windows_sha256": "f3cec8e7f8c410f4b48ba323ce8e4d7fc0c9e544fe1779211dc83bd39b5f27e8",
+      "citation_keys": [
+        "sengupta2024liver6dof",
+        "booth2021lightsabr",
+        "kaczynska2026interact"
+      ],
+      "doi": "10.1016/j.radonc.2023.110031",
+      "upstream_url": "https://github.com/Image-X-Institute/IntERAct",
+      "license_note": "Public Image X Institute IntERAct repository; synthetic sine QA traces excluded prior to fold splitting.",
+      "size_bytes": 477728,
+      "sha256": "6c0dfd5b4d0e2df2f63fb3a941d9094416480dcf42351524c9500cb6f5b30775",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D06_liver_lung_6d_i.npz"
+    },
+    "D7": {
+      "cohort_id": "D7",
+      "title": "D7: Lung/Liver 6D Cycles II",
+      "npz_filename": "D07_lung_liver_6d_ii.npz",
+      "regime": "respiratory",
+      "filtering": "raw",
+      "anatomical_site": "Lung and liver",
+      "modality": "6-DoF internal tumor translation and rotation (electromagnetic beacon and kilovoltage KIM; Couch Tracking)",
+      "nominal_rate_hz": "5 Hz",
+      "centers": "1-3 Australian centers (LIGHT-SABR and LARK; Image X Couch Tracking)",
+      "cluster_unit": "trace",
+      "target_names": [
+        "AP",
+        "SI",
+        "LR",
+        "rAP",
+        "rSI",
+        "rLR"
+      ],
+      "target_units": [
+        "mm",
+        "mm",
+        "mm",
+        "deg",
+        "deg",
+        "deg"
+      ],
+      "surrogate_names": [],
+      "surrogate_units": [],
+      "horizons_s": [
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "nominal_steps": [
+        3,
+        5,
+        10,
+        25
+      ],
+      "primary_regime": "2x",
+      "context_primary": 512,
+      "context_1x": 256,
+      "context_2x": 512,
+      "primary_metric": "Mean 3D (mm) + Rot. MAE (deg)",
+      "window_cutoff_policy": "single_cutoff_at_70pct",
+      "counts": {
+        "source_patients": 9,
+        "source_trajectories": 9,
+        "total_samples": 13092,
+        "eligible_primary_patients": 9,
+        "eligible_primary_trajectories": 9,
+        "eligible_primary_samples": 13092,
+        "eligible_1x_patients": 9,
+        "eligible_1x_trajectories": 9,
+        "eligible_2x_patients": 9,
+        "eligible_2x_trajectories": 9,
+        "primary_test_windows": 9,
+        "num_folds": 5
+      },
+      "primary_windows_sha256": "63b197088e9a30ad4e20bee9fc29482d79521c3f5959c39c0f91de7de16722bb",
+      "citation_keys": [
+        "alnaghy2019robotic6dof",
+        "booth2021lightsabr",
+        "kaczynska2026interact"
+      ],
+      "doi": "10.1088/1361-6560/ab1935",
+      "upstream_url": "https://github.com/Image-X-Institute",
+      "license_note": "Public Image X Institute 6-DoF Couch Tracking archive; verify upstream license terms before public redistribution.",
+      "size_bytes": 291478,
+      "sha256": "8c45fa0643b493e9ef3ee328c50d87b22566457d52cc03aaa3e85850ce2424a8",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D07_lung_liver_6d_ii.npz"
+    },
+    "D8": {
+      "cohort_id": "D8",
+      "title": "D8: Cine-MRI Cycles",
+      "npz_filename": "D08_cinemri_resp.npz",
+      "regime": "respiratory",
+      "filtering": "raw",
+      "anatomical_site": "Thorax and abdomen",
+      "modality": "2D sagittal cine-MRI tumor centroids across 0.35 T and 1.5 T MR-Linacs (TrackRAD2025)",
+      "nominal_rate_hz": "1.3 to 8 Hz",
+      "centers": "4 MR-Linac centers (TrackRAD2025 centers A, B, C, X)",
+      "cluster_unit": "patient",
+      "target_names": [
+        "SI",
+        "AP"
+      ],
+      "target_units": [
+        "mm",
+        "mm"
+      ],
+      "surrogate_names": [],
+      "surrogate_units": [],
+      "horizons_s": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "nominal_steps": [
+        2,
+        4,
+        8
+      ],
+      "primary_regime": "1x",
+      "context_primary": 28,
+      "context_1x": 28,
+      "context_2x": 56,
+      "primary_metric": "Mean 2D (mm)",
+      "window_cutoff_policy": "single_cutoff_at_70pct",
+      "counts": {
+        "source_patients": 74,
+        "source_trajectories": 74,
+        "total_samples": 6880,
+        "eligible_primary_patients": 73,
+        "eligible_primary_trajectories": 73,
+        "eligible_primary_samples": 6845,
+        "eligible_1x_patients": 73,
+        "eligible_1x_trajectories": 73,
+        "eligible_2x_patients": 54,
+        "eligible_2x_trajectories": 54,
+        "primary_test_windows": 73,
+        "num_folds": 5
+      },
+      "primary_windows_sha256": "d82b6cac5e1e831cf741c953919134ff2d7a7cb522db5ecabfecd15a4d33df3f",
+      "citation_keys": [
+        "wang2025trackrad"
+      ],
+      "doi": "10.1002/mp.17964",
+      "upstream_url": "https://huggingface.co/datasets/LMUK-RADONC-PHYS-RES/TrackRAD2025",
+      "license_note": "CC BY 4.0 (TrackRAD2025 public labeled challenge release); cite Wang et al. (Med Phys 2025).",
+      "size_bytes": 52243,
+      "sha256": "6d745f9530a3fd7d716c2dc0cfbaa76725a709b38734a33fdc867f56b6668660",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D08_cinemri_resp.npz"
+    },
+    "D9": {
+      "cohort_id": "D9",
+      "title": "D9: Optical Surface Cycles (raw)",
+      "npz_filename": "D09_optical_surface_raw.npz",
+      "regime": "respiratory",
+      "filtering": "raw",
+      "anatomical_site": "Thorax and abdomen",
+      "modality": "1D optical surface anterior-posterior respiratory amplitude (C-Rad Sentinel SGRT, raw 25 Hz)",
+      "nominal_rate_hz": "25 Hz",
+      "centers": "1 (MedUni Vienna / AKH Wien optical surface dataset)",
+      "cluster_unit": "patient",
+      "target_names": [
+        "AP"
+      ],
+      "target_units": [
+        "mm"
+      ],
+      "surrogate_names": [],
+      "surrogate_units": [],
+      "horizons_s": [
+        0.2,
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "nominal_steps": [
+        5,
+        13,
+        25,
+        50,
+        126
+      ],
+      "primary_regime": "1x",
+      "context_primary": 256,
+      "context_1x": 256,
+      "context_2x": 512,
+      "primary_metric": "Coord. MAE (mm)",
+      "window_cutoff_policy": "single_cutoff_at_70pct",
+      "counts": {
+        "source_patients": 207,
+        "source_trajectories": 207,
+        "total_samples": 1123997,
+        "eligible_primary_patients": 207,
+        "eligible_primary_trajectories": 207,
+        "eligible_primary_samples": 1123997,
+        "eligible_1x_patients": 207,
+        "eligible_1x_trajectories": 207,
+        "eligible_2x_patients": 207,
+        "eligible_2x_trajectories": 207,
+        "primary_test_windows": 207,
+        "num_folds": 5
+      },
+      "primary_windows_sha256": "980e4c81792cfe60b27194af4e2f550d4d74204ab117facc252195c370f315f0",
+      "citation_keys": [
+        "arnold2025sgrt"
+      ],
+      "doi": "10.5281/zenodo.16750954",
+      "upstream_url": "https://zenodo.org/records/16750954",
+      "license_note": "Creative Commons Attribution 4.0 International (CC BY 4.0); cite Arnold et al. (Phys Med Biol 2025).",
+      "size_bytes": 10053328,
+      "sha256": "8e1afc717922da2de40dbd127f3103a010a684a9037f58360d643e68f67a21a6",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D09_optical_surface_raw.npz"
+    },
+    "D9_pre_smoothed": {
+      "cohort_id": "D9_pre_smoothed",
+      "title": "D9: Optical Surface Cycles (1 Hz pre-smoothed control)",
+      "npz_filename": "D09_optical_surface_presmoothed.npz",
+      "regime": "respiratory_control",
+      "filtering": "pre-smoothed",
+      "anatomical_site": "Thorax and abdomen",
+      "modality": "1D optical surface respiratory amplitude for the exact same 207 D9 patients after 1 Hz low-pass smoothing & 20 Hz resampling",
+      "nominal_rate_hz": "20 Hz",
+      "centers": "1 (MedUni Vienna / AKH Wien paired pre-smoothed control)",
+      "cluster_unit": "patient",
+      "target_names": [
+        "AP"
+      ],
+      "target_units": [
+        "mm"
+      ],
+      "surrogate_names": [],
+      "surrogate_units": [],
+      "horizons_s": [
+        0.2,
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "nominal_steps": [
+        4,
+        10,
+        20,
+        40,
+        100
+      ],
+      "primary_regime": "1x",
+      "context_primary": 256,
+      "context_1x": 256,
+      "context_2x": 512,
+      "primary_metric": "Coord. MAE (mm)",
+      "window_cutoff_policy": "single_cutoff_at_70pct",
+      "counts": {
+        "source_patients": 207,
+        "source_trajectories": 207,
+        "total_samples": 844489,
+        "eligible_primary_patients": 207,
+        "eligible_primary_trajectories": 207,
+        "eligible_primary_samples": 844489,
+        "eligible_1x_patients": 207,
+        "eligible_1x_trajectories": 207,
+        "eligible_2x_patients": 207,
+        "eligible_2x_trajectories": 207,
+        "primary_test_windows": 207,
+        "num_folds": 5
+      },
+      "primary_windows_sha256": "50042004c3b98adad0dabe0fe69c5781bb48bca6da4e1aa9ee34d8c413d97b80",
+      "citation_keys": [
+        "arnold2025sgrt"
+      ],
+      "doi": "10.5281/zenodo.16750954",
+      "upstream_url": "https://zenodo.org/records/16750954",
+      "license_note": "Creative Commons Attribution 4.0 International (CC BY 4.0); paired control for D9.",
+      "size_bytes": 4266058,
+      "sha256": "c06200ad5a467315d87cf022fdd62e207cfa77cabf22c4473e1485e666c641d9",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D09_optical_surface_presmoothed.npz"
+    },
+    "D10": {
+      "cohort_id": "D10",
+      "title": "D10: Pelvic 4D-US Drift",
+      "npz_filename": "D10_pelvic_4dus.npz",
+      "regime": "pelvic_drift",
+      "filtering": "raw",
+      "anatomical_site": "Prostate",
+      "modality": "Transperineal 4D ultrasound intrafraction prostate tracking (Clarity Autoscan; ProMotion LMU)",
+      "nominal_rate_hz": "2.1 Hz",
+      "centers": "1 (LMU University Hospital Munich)",
+      "cluster_unit": "patient",
+      "target_names": [
+        "LR",
+        "SI",
+        "AP"
+      ],
+      "target_units": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "surrogate_names": [],
+      "surrogate_units": [],
+      "horizons_s": [
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "nominal_steps": [
+        1,
+        2,
+        4,
+        10
+      ],
+      "primary_regime": "1x",
+      "context_primary": 128,
+      "context_1x": 128,
+      "context_2x": 256,
+      "primary_metric": "Mean 3D (mm)",
+      "window_cutoff_policy": "single_cutoff_at_70pct",
+      "counts": {
+        "source_patients": 191,
+        "source_trajectories": 3415,
+        "total_samples": 1982223,
+        "eligible_primary_patients": 191,
+        "eligible_primary_trajectories": 3315,
+        "eligible_primary_samples": 1976448,
+        "eligible_1x_patients": 191,
+        "eligible_1x_trajectories": 3315,
+        "eligible_2x_patients": 182,
+        "eligible_2x_trajectories": 2306,
+        "primary_test_windows": 3315,
+        "num_folds": 5
+      },
+      "primary_windows_sha256": "9fbf7d2c5551952a74da5d2b96f655a0f64baa82412a4f124597405c15ad2ed7",
+      "citation_keys": [
+        "ballhausen2019promotion"
+      ],
+      "doi": "10.1038/s41597-022-01583-0",
+      "upstream_url": "https://doi.org/10.1038/s41597-022-01583-0",
+      "license_note": "Creative Commons Attribution 4.0 International (CC BY 4.0); cite Ballhausen et al. (Sci Data 2022).",
+      "size_bytes": 20359001,
+      "sha256": "5918e0d68e1436492e98e23ef7245e755234022209fa14f727337404abfc60c8",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D10_pelvic_4dus.npz"
+    },
+    "D11": {
+      "cohort_id": "D11",
+      "title": "D11: Pelvic Beacon Drift",
+      "npz_filename": "D11_pelvic_beacon.npz",
+      "regime": "pelvic_drift",
+      "filtering": "pre-smoothed",
+      "anatomical_site": "Prostate",
+      "modality": "3D electromagnetic transponder prostate motion (Calypso)",
+      "nominal_rate_hz": "50 Hz",
+      "centers": "1 (M. D. Anderson Orlando; curated by Image X Institute)",
+      "cluster_unit": "recording",
+      "target_names": [
+        "LR",
+        "SI",
+        "AP"
+      ],
+      "target_units": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "surrogate_names": [],
+      "surrogate_units": [],
+      "horizons_s": [
+        0.2,
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "nominal_steps": [
+        10,
+        25,
+        50,
+        100,
+        250
+      ],
+      "primary_regime": "1x",
+      "context_primary": 512,
+      "context_1x": 512,
+      "context_2x": 1024,
+      "primary_metric": "Mean 3D (mm)",
+      "window_cutoff_policy": "24_cutoffs_in_final_30pct",
+      "counts": {
+        "source_patients": 4,
+        "source_trajectories": 4,
+        "total_samples": 457028,
+        "eligible_primary_patients": 4,
+        "eligible_primary_trajectories": 4,
+        "eligible_primary_samples": 457028,
+        "eligible_1x_patients": 4,
+        "eligible_1x_trajectories": 4,
+        "eligible_2x_patients": 4,
+        "eligible_2x_trajectories": 4,
+        "primary_test_windows": 96,
+        "num_folds": 4
+      },
+      "primary_windows_sha256": "e8a51e836c8634b7de705f87aaa25a2e8be7897bb32d959b9cfdbbfc1341d075",
+      "citation_keys": [
+        "langen2008prostate"
+      ],
+      "doi": "10.1016/j.ijrobp.2007.11.054",
+      "upstream_url": "https://github.com/Image-X-Institute/Real-Time-Motion-Management-Benchmarking",
+      "license_note": "MIT License in upstream Image X repository; cite Langen et al. (IJROBP 2008).",
+      "size_bytes": 5873716,
+      "sha256": "cb2624ed4aa6393af985e779ab1144a966ba5f4aef9f89f1fe88537ff38868a0",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D11_pelvic_beacon.npz"
+    },
+    "D12": {
+      "cohort_id": "D12",
+      "title": "D12: Pelvic Cine-MRI Drift",
+      "npz_filename": "D12_pelvic_cinemri.npz",
+      "regime": "pelvic_drift",
+      "filtering": "raw",
+      "anatomical_site": "Pelvis",
+      "modality": "2D sagittal cine-MRI pelvic target centroids (TrackRAD2025)",
+      "nominal_rate_hz": "1.6 to 8 Hz",
+      "centers": "2 MR-Linac centers (TrackRAD2025 centers A and C)",
+      "cluster_unit": "patient",
+      "target_names": [
+        "SI",
+        "AP"
+      ],
+      "target_units": [
+        "mm",
+        "mm"
+      ],
+      "surrogate_names": [],
+      "surrogate_units": [],
+      "horizons_s": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "nominal_steps": [
+        2,
+        4,
+        8
+      ],
+      "primary_regime": "1x",
+      "context_primary": 28,
+      "context_1x": 28,
+      "context_2x": null,
+      "primary_metric": "Mean 2D (mm)",
+      "window_cutoff_policy": "single_cutoff_at_70pct",
+      "counts": {
+        "source_patients": 14,
+        "source_trajectories": 14,
+        "total_samples": 991,
+        "eligible_primary_patients": 14,
+        "eligible_primary_trajectories": 14,
+        "eligible_primary_samples": 991,
+        "eligible_1x_patients": 14,
+        "eligible_1x_trajectories": 14,
+        "eligible_2x_patients": 0,
+        "eligible_2x_trajectories": 0,
+        "primary_test_windows": 14,
+        "num_folds": 5
+      },
+      "primary_windows_sha256": "92bcba1c6f11012975881852c7a354ccab34a70bf9c4c093bf0820a209e68a9d",
+      "citation_keys": [
+        "wang2025trackrad"
+      ],
+      "doi": "10.1002/mp.17964",
+      "upstream_url": "https://huggingface.co/datasets/LMUK-RADONC-PHYS-RES/TrackRAD2025",
+      "license_note": "CC BY 4.0 (TrackRAD2025 public labeled challenge release); cite Wang et al. (Med Phys 2025).",
+      "size_bytes": 9040,
+      "sha256": "d9ae312465d294e1952096a6f29bcb15f5dbd5cac5cd3341e05d3158aec6ecd3",
+      "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/D12_pelvic_cinemri.npz"
+    }
+  },
+  "hdf5_bundle": {
+    "filename": "rt_motion_datasets_v1.h5",
+    "size_bytes": 475117016,
+    "sha256": "58e76ac3139a2308037d6247f8c7452ba9ca163c185b61e2b3ab0b74c1f5a1b4",
+    "download_url": "https://github.com/lc82111/rt-motion-datasets/releases/download/v1.0.0/rt_motion_datasets_v1.h5"
+  }
+}

@@ -1,0 +1,36 @@
+"""Standardized loader and window generator for the RT-Motion TSFM dataset collection (D1-D12)."""
+from .loader import (
+    COHORT_IDS,
+    PRIMARY_COHORT_IDS,
+    Cohort,
+    EvalWindow,
+    TraceRecord,
+    decrypt_file,
+    download_assets,
+    encrypt_file,
+    load_cohort,
+    load_hdf5,
+    load_manifest,
+    load_splits,
+    make_test_windows,
+    target_steps,
+    verify_assets,
+)
+
+__all__ = [
+    "COHORT_IDS",
+    "PRIMARY_COHORT_IDS",
+    "Cohort",
+    "EvalWindow",
+    "TraceRecord",
+    "decrypt_file",
+    "download_assets",
+    "encrypt_file",
+    "load_cohort",
+    "load_hdf5",
+    "load_manifest",
+    "load_splits",
+    "make_test_windows",
+    "target_steps",
+    "verify_assets",
+]
